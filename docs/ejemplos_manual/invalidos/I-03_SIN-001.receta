@@ -1,0 +1,6 @@
+# Ejemplo inválido 3: falta el nombre de la receta.
+receta porciones 2
+ingredientes:
+  harina 200 g
+pasos:
+  1. mezclar [harina]

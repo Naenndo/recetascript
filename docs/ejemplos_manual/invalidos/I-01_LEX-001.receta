@@ -1,0 +1,6 @@
+# Ejemplo inválido 1: carácter no reconocido.
+receta "Prueba" porciones 2
+ingredientes:
+  harina 200 g @
+pasos:
+  1. mezclar [harina]

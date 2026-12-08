@@ -1,0 +1,11 @@
+# Ejemplo válido 3: ingrediente de varias palabras y tiempo en minutos.
+receta "Arroz blanco" porciones 4 tiempo 35 min
+ingredientes:
+  arroz 2 taza
+  agua 4 taza
+  aceite vegetal 3 cda
+  sal 1 cdta
+pasos:
+  1. sofreír [arroz, aceite vegetal] a fuego medio por 5 min
+  2. agregar [agua, sal] y tapar por 20 min
+  3. reposar [arroz] por 10 min

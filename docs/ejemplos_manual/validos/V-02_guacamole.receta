@@ -1,0 +1,12 @@
+# Ejemplo válido 2: sin tiempo declarado ni duraciones.
+receta "Guacamole" porciones 3
+ingredientes:
+  aguacate 3 pza
+  jitomate 1 pza
+  cebolla 0.5 pza
+  limón 2 pza
+  sal 1 cdta
+pasos:
+  1. machacar [aguacate]
+  2. picar [jitomate, cebolla] finamente
+  3. mezclar [aguacate, jitomate, cebolla, limón, sal]

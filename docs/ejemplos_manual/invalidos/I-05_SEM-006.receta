@@ -1,0 +1,6 @@
+# Ejemplo inválido 5: ingrediente usado en un paso y no declarado.
+receta "Quesadillas" porciones 2
+ingredientes:
+  tortilla 4 pza
+pasos:
+  1. calentar [tortilla, queso]

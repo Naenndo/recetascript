@@ -1,0 +1,10 @@
+# Ejemplo válido 1: receta completa con tiempo, ajuste y duraciones.
+receta "Hot cakes" porciones 4 tiempo 8 min
+ingredientes:
+  harina 200 g
+  leche 250 ml
+  huevo 2 pza
+  mantequilla 20 g
+pasos:
+  1. mezclar [harina, leche, huevo] por 5 min
+  2. cocinar [mantequilla] a fuego medio por 3 min

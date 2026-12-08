@@ -1,0 +1,6 @@
+# Ejemplo inválido 2: cadena sin cerrar.
+receta "Prueba porciones 2
+ingredientes:
+  harina 200 g
+pasos:
+  1. mezclar [harina]

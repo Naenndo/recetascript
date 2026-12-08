@@ -1,0 +1,6 @@
+# Ejemplo inválido 4: unidad fuera del catálogo.
+receta "Pan" porciones 2
+ingredientes:
+  harina 200 oz
+pasos:
+  1. mezclar [harina]

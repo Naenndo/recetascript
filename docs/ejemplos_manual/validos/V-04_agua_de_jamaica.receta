@@ -1,0 +1,10 @@
+# Ejemplo válido 4: comentario al final de línea y paso sin ingredientes.
+receta "Agua de jamaica" porciones 8   # rinde 2 litros
+ingredientes:
+  flor de jamaica 100 g
+  agua 2 l
+  azúcar 150 g
+pasos:
+  1. hervir [flor de jamaica, agua] por 10 min
+  2. endulzar [azúcar]
+  3. enfriar por 60 min
