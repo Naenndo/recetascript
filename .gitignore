@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Configuración de IDE
+.idea/
+.vscode/
+
+# Artefactos de compilación
+build/
+dist/
+
+# Temporales / salidas
+*.log
+*.pdf
+*.tmp

@@ -1,0 +1,5 @@
+receta "Pan" porciones 2 tiempo 5 min
+ingredientes:
+  harina 200
+pasos:
+  1. mezclar [harina] por 5 min

@@ -1,0 +1,10 @@
+receta "Frijoles de olla" porciones 6 tiempo 2.5 h
+ingredientes:
+  frijol 500 g
+  agua 2 l
+  cebolla 1 pza
+  sal 2 cdta
+pasos:
+  1. lavar [frijol]
+  2. cocer [frijol, agua, cebolla] a fuego bajo por 2 h
+  3. sazonar [sal] por 30 min

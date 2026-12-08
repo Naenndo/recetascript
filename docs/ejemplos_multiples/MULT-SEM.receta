@@ -1,0 +1,10 @@
+# Varios errores semánticos en una sola ejecución (HT-07)
+receta "Hot cakes" porciones 0 tiempo 8 min
+ingredientes:
+  harina 0 g
+  leche 250 ml
+  huevo 2 pza
+  mantequilla 20 g
+pasos:
+  1. mezclar [harina, crema, huevo] por 5 min
+  2. cocinar [mantequilla] a fuego medio por 3 min

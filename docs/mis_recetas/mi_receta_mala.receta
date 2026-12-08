@@ -1,0 +1,10 @@
+receta "Sopa de fideo" porciones 0 tiempo 20 min
+ingredientes:
+  fideo 200 g
+  fideo 100 g
+  agua 2 taza
+  sal 0 cdta
+pasos:
+  1. hervir [agua, zanahoria] por 15 min
+  3. agregar [fideo] por 5 min
+  4. sazonar [sal] a fuego bajo

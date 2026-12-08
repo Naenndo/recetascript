@@ -1,0 +1,10 @@
+# Válida, pero produce SEM-W01 (10 min declarados contra 5 min de pasos)
+# y SEM-W02 (la sal se declara y ningún paso la usa)
+receta "Huevos revueltos" porciones 2 tiempo 10 min
+ingredientes:
+  huevo 4 pza
+  aceite 1 cda
+  sal 1 cdta
+pasos:
+  1. batir [huevo] por 2 min
+  2. cocinar [huevo, aceite] a fuego bajo por 3 min
